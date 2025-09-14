@@ -1,0 +1,44 @@
+resume.ipynb - Cell-by-Cell Documentation
+========================================
+
+1. Import libraries (pandas, seaborn, matplotlib, numpy)
+2. Load the dataset (UpdatedResumeDataSet.csv) into a DataFrame and display it
+3. Show the shape (rows, columns) of the DataFrame
+4. Markdown: "EXPLORING CATEGORIES"
+5. Show value counts for each resume category
+6. Plot a countplot (bar chart) of categories
+7. Plot a pie chart of category distribution
+8. Markdown: "Exploring Data"
+9. Show descriptive statistics of the DataFrame
+10. Display the first category value
+11. Display the first resume text
+12. Markdown: "Cleaning Data" (lists cleaning steps)
+13. Define a function clean_resume to clean text (remove URLs, mentions, hashtags, special chars, etc.)
+14. Test the clean_resume function on a sample string
+15. Display all resume texts
+16. Apply clean_resume to all resumes in the DataFrame
+17. Display the cleaned first resume
+18. Markdown: "Words into categories values"
+19. Display all category values
+20. Import LabelEncoder and create an encoder instance
+21. Fit the encoder, transform categories to numbers, and display them
+22. Show unique category values (now numeric)
+23. Markdown: "Vectorization"
+24. Import TfidfVectorizer, fit on resumes, and transform resumes to vectors
+25. Display the DataFrame
+26. Markdown: "Splitting"
+27. Import train_test_split
+28. Split the data into training and test sets
+29. Show the shape of X_train
+30. Show the shape of X_test
+31. Markdown: "Now train the model and print the classification report"
+32. Import classifiers and metrics; train and evaluate KNeighborsClassifier
+33. Train and evaluate SVC (Support Vector Classifier)
+34. Train and evaluate RandomForestClassifier
+35. Markdown: "Save Files"
+36. Save the TF-IDF vectorizer, SVC model, and encoder using pickle
+37. Markdown: "Prediction System"
+38. Define a function pred to predict the category of a resume
+39. Test the prediction function on a sample resume string
+
+This file documents each cell's purpose and logic. For details, see the notebook code and markdown cells.

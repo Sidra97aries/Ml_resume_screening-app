@@ -1,0 +1,37 @@
+resume.ipynb - Notebook Documentation
+====================================
+
+Overview:
+---------
+This Jupyter notebook is part of the Resume Category Prediction project. It is likely used for data exploration, preprocessing, model training, or testing related to resume classification. The notebook allows for interactive code execution, visualization, and step-by-step development.
+
+Typical Contents (for a project like this):
+-------------------------------------------
+- Data loading and exploration (e.g., reading resumes, displaying samples)
+- Data cleaning and preprocessing (e.g., text cleaning, feature extraction)
+- Feature engineering (e.g., TF-IDF vectorization)
+- Model training (e.g., training a classifier such as SVC)
+- Model evaluation (e.g., accuracy, confusion matrix)
+- Saving trained models (e.g., using pickle to save .pkl files)
+- Testing predictions on new data
+
+How to Use:
+-----------
+- Open the notebook in Jupyter or VS Code.
+- Run cells sequentially to reproduce the workflow.
+- Modify or add cells for further experimentation.
+
+Note:
+-----
+- This file is for documentation only and does not alter the notebook itself.
+- For details on each cell, open the notebook and review the code and markdown cells.
+
+Project Files:
+--------------
+- resume.ipynb: The notebook for interactive development and experimentation.
+- app.py: The main Streamlit application for resume category prediction.
+- app_explanation.txt: Documentation for the Streamlit app code.
+- clf.pkl, tfidf.pkl, encoder.pkl: Pre-trained model and vectorizer files.
+- UpdatedResumeDataSet.csv: Likely the dataset used for training/testing.
+
+If you need a cell-by-cell summary, please let me know!

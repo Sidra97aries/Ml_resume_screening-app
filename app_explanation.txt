@@ -1,0 +1,59 @@
+Resume Category Prediction App - Code Explanation
+==================================================
+
+Overview:
+---------
+This Python application uses Streamlit to create a web interface for predicting the job category of a resume. It leverages a pre-trained machine learning model, a TF-IDF vectorizer, and an encoder to process and classify uploaded resumes in PDF, DOCX, or TXT format.
+
+Key Features:
+-------------
+- Upload a resume in PDF, DOCX, or TXT format.
+- Extract and clean the text from the uploaded file.
+- Use a TF-IDF vectorizer and a trained classifier to predict the job category.
+- Display the predicted category to the user.
+
+File Structure:
+---------------
+- app.py: Main application file.
+- clf.pkl, tfidf.pkl, encoder.pkl: Pre-trained model, vectorizer, and encoder files.
+
+Code Explanation:
+-----------------
+1. **Imports and Model Loading**
+   - Imports required libraries: streamlit, pickle, docx, PyPDF2, re.
+   - Loads the pre-trained classifier (`clf.pkl`), TF-IDF vectorizer (`tfidf.pkl`), and label encoder (`encoder.pkl`).
+
+2. **cleanResume(txt)**
+   - Cleans the input resume text by removing URLs, mentions, hashtags, special characters, non-ASCII characters, and extra whitespace using regular expressions.
+
+3. **extract_text_from_pdf(file)**
+   - Extracts text from a PDF file using PyPDF2.
+
+4. **extract_text_from_docx(file)**
+   - Extracts text from a DOCX file using python-docx.
+
+5. **extract_text_from_txt(file)**
+   - Extracts text from a TXT file, trying utf-8 and falling back to latin-1 encoding if needed.
+
+6. **handle_file_upload(uploaded_file)**
+   - Determines the file type (PDF, DOCX, or TXT) and extracts text accordingly. Raises an error for unsupported file types.
+
+7. **pred(input_resume)**
+   - Cleans the input text, vectorizes it using the TF-IDF vectorizer, predicts the category using the classifier, and decodes the category name using the encoder.
+
+8. **main()**
+   - Sets up the Streamlit app layout.
+   - Handles file upload, text extraction, prediction, and displays results to the user.
+
+Usage:
+------
+Run the app with:
+    streamlit run app.py
+
+Requirements:
+-------------
+- streamlit
+- scikit-learn
+- python-docx
+- PyPDF2
+- Pre-trained model files: clf.pkl, tfidf.pkl, encoder.pkl
